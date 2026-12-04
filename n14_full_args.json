@@ -1,0 +1,10 @@
+{
+  "dataroot": "/opt/dlami/nvme/circuitnet_data/congestion",
+  "ann_file_train": "./files/train_N14_clean.csv",
+  "ann_file_val": "./files/test_N14_clean.csv",
+  "ann_file_test": "./files/test_N14_clean.csv",
+  "batch_size": 16,
+  "max_iters": 50000,
+  "threads": 1,
+  "cpu": false
+}

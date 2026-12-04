@@ -1,0 +1,13 @@
+*.npz
+*.npy
+*.tar*
+*.zip
+*.pth
+*.pt
+*.ckpt
+*.log
+*.pem
+__pycache__/
+work_dir/
+data/
+training_set*/

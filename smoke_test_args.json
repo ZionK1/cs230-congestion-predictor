@@ -1,0 +1,1 @@
+{"dataroot": "./smoke_data", "ann_file_test": "./files/smoke_train.csv", "cpu": false}

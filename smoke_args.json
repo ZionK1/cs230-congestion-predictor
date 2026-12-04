@@ -1,0 +1,1 @@
+{"dataroot": "./smoke_data", "ann_file_train": "./files/smoke_train.csv", "ann_file_val": "./files/smoke_train.csv", "batch_size": 2, "max_iters": 100}

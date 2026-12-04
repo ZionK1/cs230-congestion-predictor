@@ -1,0 +1,1 @@
+{"dataroot": "/opt/dlami/nvme/circuitnet_data/congestion", "ann_file_train": "./files/vortex_train.csv", "ann_file_val": "./files/vortex_test.csv", "ann_file_test": "./files/vortex_test.csv", "batch_size": 8, "max_iters": 100, "threads": 2, "cpu": false}
